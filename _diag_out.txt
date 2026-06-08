@@ -1,0 +1,12 @@
+tail frames 60 head frames 60 fps 12
+--- best 8 alignments (k frames, ~sec, mean_diff) ---
+  k=18  1.500s  diff=0.05999
+  k=19  1.583s  diff=0.06055
+  k=17  1.417s  diff=0.06089
+  k=16  1.333s  diff=0.06209
+  k=20  1.667s  diff=0.06323
+  k=15  1.250s  diff=0.06334
+  k=14  1.167s  diff=0.06471
+  k=13  1.083s  diff=0.06616
+global min diff = 0.05999 at k= 18
+diff(A_last, B_first) = 0.09605
