@@ -1,18 +1,18 @@
 {
   "overlap": {
-    "overlap_frames": 0,
-    "overlap_seconds": 0.0,
-    "fps": 5.0,
-    "mean_difference": 0.05945450812578201,
+    "overlap_frames": 6,
+    "overlap_seconds": 0.25,
+    "fps": 24.0,
+    "mean_difference": 0.03788864240050316,
     "threshold": 0.04,
-    "first_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/0cc42b8a-d952-4245-8b51-d1bab231c137.mp4",
-    "second_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089763780000000000000000000000ffffac190d888b5138.mp4"
+    "first_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/02178089908076900000000000000000000ffffac190d885ffbed.mp4",
+    "second_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089968619700000000000000000000ffffac190d88433cb0.mp4"
   },
   "concat": {
     "output_path": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/outputResults/joined.mp4",
-    "trimmed_seconds": 0.0,
-    "trimmed_frames": 0,
-    "first_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/0cc42b8a-d952-4245-8b51-d1bab231c137.mp4",
-    "second_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089763780000000000000000000000ffffac190d888b5138.mp4"
+    "trimmed_seconds": 0.25,
+    "trimmed_frames": 6,
+    "first_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/02178089908076900000000000000000000ffffac190d885ffbed.mp4",
+    "second_video": "/Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089968619700000000000000000000ffffac190d88433cb0.mp4"
   }
 }

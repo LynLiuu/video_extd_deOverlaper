@@ -48,7 +48,7 @@ def detect_overlap(
     first_video: str,
     second_video: str,
     *,
-    fps: float = 5.0,
+    fps: float = 24.0,
     max_overlap_seconds: float = 10.0,
     compare_width: int = 64,
     compare_height: int = 36,

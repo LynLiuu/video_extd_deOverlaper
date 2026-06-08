@@ -1,9 +1,10 @@
 === Overlap Detection Report ===
-First  video : /Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/0cc42b8a-d952-4245-8b51-d1bab231c137.mp4
-Second video : /Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089763780000000000000000000000ffffac190d888b5138.mp4
-Compare fps  : 5.0
+First  video : /Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videosPart1/02178089908076900000000000000000000ffffac190d885ffbed.mp4
+Second video : /Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/inputVideos/videoPart2/02178089968619700000000000000000000ffffac190d88433cb0.mp4
+Compare fps  : 24.0
 Threshold    : 0.04
-Overlap      : none detected
+Overlap      : 6 frames (~0.250s)
+Mean diff    : 0.03789
 
 Output video : /Users/bytedance/Documents/trae_projects/video_extd_deOverlaper/workplace/outputResults/joined.mp4
-Trimmed      : 0 frames (~0.000s) from the head of video 2
+Trimmed      : 6 frames (~0.250s) from the head of video 2

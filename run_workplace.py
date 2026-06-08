@@ -56,7 +56,7 @@ def _first_video(folder: str) -> str:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="Run video_dedup over the workplace folders.")
-    parser.add_argument("--fps", type=float, default=5.0, help="Comparison fps for detection.")
+    parser.add_argument("--fps", type=float, default=24.0, help="Comparison fps for detection.")
     parser.add_argument("--max-overlap-seconds", type=float, default=10.0)
     parser.add_argument("--threshold", type=float, default=0.04)
     parser.add_argument("--crf", type=int, default=18)

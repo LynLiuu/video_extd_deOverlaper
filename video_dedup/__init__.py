@@ -34,7 +34,7 @@ def process_videos(
     second_video: str,
     output_path: str,
     *,
-    fps: float = 5.0,
+    fps: float = 24.0,
     max_overlap_seconds: float = 10.0,
     threshold: float = 0.04,
     crf: int = 18,
